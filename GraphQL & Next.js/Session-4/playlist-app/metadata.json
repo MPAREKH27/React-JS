@@ -1,0 +1,6 @@
+{
+  "name": "Playlist App",
+  "description": "GraphQL Playlist App demonstrating addSong with optimistic UI, updateSong, deleteSong mutations, and Apollo Client",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

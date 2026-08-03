@@ -1,0 +1,6 @@
+{
+  "name": "GraphQL Apollo Client Guide",
+  "description": "Interactive GraphQL & Apollo Client application covering useQuery restaurant list, Flipkart product grid, loading and error states, modular components, and Next.js Apollo query debugging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

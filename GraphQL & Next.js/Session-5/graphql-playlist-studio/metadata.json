@@ -1,0 +1,6 @@
+{
+  "name": "GraphQL Playlist Studio",
+  "description": "Interactive GraphQL schema builder, GraphiQL / Apollo Sandbox IDE, live Introspection inspector, and Playlist & Song music manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

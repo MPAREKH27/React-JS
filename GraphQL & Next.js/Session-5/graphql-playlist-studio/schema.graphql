@@ -1,0 +1,60 @@
+"""
+GraphQL Schema for Playlist and Song application
+"""
+
+type Song {
+  id: ID!
+  title: String!
+  artist: String!
+  duration: Int! # Duration in seconds
+}
+
+type Playlist {
+  id: ID!
+  name: String!
+  songs: [Song!]!
+}
+
+type Query {
+  """
+  Fetch a single playlist by its unique ID, including all its songs
+  """
+  playlist(id: ID!): Playlist
+
+  """
+  Fetch all playlists in the library
+  """
+  playlists: [Playlist!]!
+
+  """
+  Fetch a single song by its unique ID
+  """
+  song(id: ID!): Song
+
+  """
+  Fetch all songs across all playlists
+  """
+  songs: [Song!]!
+}
+
+type Mutation {
+  """
+  Create a new playlist
+  """
+  createPlaylist(name: String!): Playlist!
+
+  """
+  Add a new song with title, artist, and duration (in seconds) to a playlist
+  """
+  addSongToPlaylist(playlistId: ID!, title: String!, artist: String!, duration: Int!): Playlist!
+
+  """
+  Update the duration of a song
+  """
+  updateSongDuration(id: ID!, duration: Int!): Song
+
+  """
+  Delete a song from the library
+  """
+  deleteSong(id: ID!): Boolean!
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GraphQL Explorer & Learning Workbench",
+  "description": "Interactive GraphQL playground, live query runner for PokeAPI, REST comparison suite, schema query sandbox, and mutation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
