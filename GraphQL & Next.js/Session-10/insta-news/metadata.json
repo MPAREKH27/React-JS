@@ -1,0 +1,6 @@
+{
+  "name": "insta-news",
+  "description": "A news feed app featuring GraphQL API, Firebase Authentication with Google Sign-In, and AI-powered post summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

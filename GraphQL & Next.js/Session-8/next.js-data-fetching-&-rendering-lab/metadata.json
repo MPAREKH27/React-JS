@@ -1,0 +1,6 @@
+{
+  "name": "Next.js Data Fetching & Rendering Lab",
+  "description": "Interactive Next.js SSG vs SSR comparison, live page previews, mock API server, GraphQL query tester, and architectural diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Next.js Pages Router Showcase",
+  "description": "Next.js file-based routing demonstration with pages, dynamic routes, navbar navigation, SSG with getStaticPaths/getStaticProps, and Flipkart product details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
