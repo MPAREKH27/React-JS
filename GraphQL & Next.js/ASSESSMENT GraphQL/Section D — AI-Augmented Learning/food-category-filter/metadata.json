@@ -1,0 +1,6 @@
+{
+  "name": "Food Category Filter",
+  "description": "A React app using Apollo Client's useQuery hook to fetch food categories and filter a menu in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

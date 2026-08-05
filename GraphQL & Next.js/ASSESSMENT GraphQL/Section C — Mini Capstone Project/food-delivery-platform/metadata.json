@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Food Delivery Platform",
+  "description": "Full-stack AI-powered food delivery platform with GraphQL menu fetching, Redux cart management, Firebase auth and real-time order history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

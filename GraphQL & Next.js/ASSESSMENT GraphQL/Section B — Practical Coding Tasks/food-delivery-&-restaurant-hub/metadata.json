@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery & Restaurant Hub",
+  "description": "React application featuring Food Item Cards, custom useFetchRestaurants hook, Firestore Real-Time Order Tracking, and Apollo GraphQL Restaurant Listing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
